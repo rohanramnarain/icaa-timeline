@@ -1,4 +1,4 @@
-/* IndoCaribbean American Archive — TimelineJS iframe theme */
+/* IndoCaribbean American Archive — TimelineJS theme */
 
 .tl-timeline,
 .tl-slide-background {
@@ -11,7 +11,7 @@
   color: #000000 !important;
 }
 
-/* Match the original shortcode's sans-serif presentation. */
+/* Typography */
 .tl-timeline,
 .tl-timeline h1,
 .tl-timeline h2,
@@ -41,16 +41,60 @@
   background: #28623c !important;
   border-top-color: #1d482c !important;
 }
+
 .tl-timeaxis-content-container {
   background-color: #ffffff !important;
 }
+
 .tl-timeaxis-background {
   background: #f4c95d !important;
   border-top-color: #d3a73a !important;
 }
+
 .tl-timeaxis .tl-timeaxis-tick,
 .tl-timenav .tl-timenav-line {
   border-color: #8d6c1f !important;
 }
+
 .tl-timeaxis .tl-timeaxis-tick {
   color: #6d6d6d !important;
+}
+
+.tl-timeaxis .tl-timeaxis-content-container {
+  color: #1b1b1b !important;
+}
+
+/* Event markers */
+.tl-timemarker .tl-timemarker-content-container {
+  background-color: #b23a48 !important;
+  border-color: #b23a48 !important;
+}
+
+.tl-timemarker.tl-timemarker-active .tl-timemarker-content-container {
+  background-color: #7f1d2d !important;
+  border-color: #7f1d2d !important;
+}
+
+.tl-timemarker .tl-timemarker-content,
+.tl-timemarker .tl-timemarker-content * {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+/* Previous/next event navigation */
+.tl-slidenav-next,
+.tl-slidenav-previous {
+  color: #cd2653 !important;
+}
+
+.tl-slidenav-previous .tl-slidenav-title,
+.tl-slidenav-next .tl-slidenav-title {
+  color: #6d6d6d !important;
+  opacity: 0.7 !important;
+}
+
+.tl-slidenav-previous:hover .tl-slidenav-title,
+.tl-slidenav-next:hover .tl-slidenav-title {
+  color: #000000 !important;
+  opacity: 1 !important;
+}
